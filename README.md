@@ -112,44 +112,58 @@
 ![Illustrator](https://img.shields.io/badge/-Illustrator-364456?style=flat)
 ![Photoshop](https://img.shields.io/badge/-Photoshop-364456?style=flat)
 
-### ⚙️ &nbsp;My Projects
+### 🚀 &nbsp;My Projects
 
-#### Data Engineering
+#### ⚙️ &nbsp;Data Engineering
 
-| Project | What it does |
-| --- | --- |
-| [Weather Data Ingestion Pipeline](https://github.com/ShubhamGupta19/Weather-Data-Ingestion-Pipeline) | Loads weather station records into PostgreSQL and exposes annual summaries through an API. |
-| [SQS to PostgreSQL ETL](https://github.com/ShubhamGupta19/ETL-SQS-to-Postgres-Fetch) | Reads SQS messages, masks sensitive fields, and loads the results into PostgreSQL. |
-| [Taxi Data Analytics Pipeline](https://github.com/ShubhamGupta19/Taxi-Data-Analytics-ETL-pipeline) | Models NYC taxi trip data for analytics with Python, Mage, and BigQuery. |
+<table>
+  <tr>
+    <td>
+      <a href="https://github.com/ShubhamGupta19/Weather-Data-Ingestion-Pipeline"><strong>🌦️ Weather Data Pipeline</strong></a><br>
+      Turn daily station readings into annual temperature and rainfall summaries available through an API.<br><br>
+      <img alt="Python" src="https://img.shields.io/badge/Python-0E6473?style=flat"> <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-0E6473?style=flat"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-0E6473?style=flat">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/ShubhamGupta19/ETL-SQS-to-Postgres-Fetch"><strong>📨 SQS to PostgreSQL</strong></a><br>
+      Mask sensitive fields in queued JSON events before loading them into PostgreSQL. Run the pipeline locally with LocalStack.<br><br>
+      <img alt="Amazon SQS" src="https://img.shields.io/badge/Amazon%20SQS-854712?style=flat"> <img alt="Python" src="https://img.shields.io/badge/Python-854712?style=flat"> <img alt="Docker" src="https://img.shields.io/badge/Docker-854712?style=flat">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/ShubhamGupta19/Taxi-Data-Analytics-ETL-pipeline"><strong>🚕 NYC Taxi Analytics</strong></a><br>
+      Model trip records for SQL analysis of fares, distances, and pickup locations.<br><br>
+      <img alt="Mage" src="https://img.shields.io/badge/Mage-604099?style=flat"> <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-604099?style=flat"> <img alt="Looker Studio" src="https://img.shields.io/badge/Looker%20Studio-604099?style=flat">
+    </td>
+  </tr>
+</table>
 
-#### Data Science
+<table>
+  <tr>
+    <th width="50%">🧠 Data Science</th>
+    <th width="50%">📱 Full Stack &amp; Mobile</th>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/Faulty-Sensor-Detection"><strong>🚛 Truck Sensor Faults</strong></a><br>Detect air pressure system failures.</td>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/Flutter-Simple-Chat-App"><strong>💬 Flutter Chat</strong></a><br>Chat with Firebase sign-in.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/Finance-Complaint-Detection"><strong>🏦 Financial Complaints</strong></a><br>Predict which complaints customers may dispute.</td>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/blood_donation_App_using_Flutter"><strong>🩸 Blood Donation</strong></a><br>A mobile app built with Flutter.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/Real-Time-Environmental-Monitoring"><strong>🌿 Air Quality</strong></a><br>Classify air quality from environmental readings.</td>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/Authentication-using-Flask-and-MongoDB"><strong>🔐 User Authentication</strong></a><br>Sign-in with Flask and MongoDB.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/Movie-Recommender-System"><strong>🎬 Movie Recommender</strong></a><br>Suggest films to watch next.</td>
+    <td width="50%"><a href="https://github.com/ShubhamGupta19/Retail-Analysis-Flask-App"><strong>🛍️ Retail Analytics</strong></a><br>Explore retail data in a Flask app.</td>
+  </tr>
+</table>
 
-<div>
-  
-| Project |
-|---------|
-| [Faulty Sensor Detection](https://github.com/ShubhamGupta19/Faulty-Sensor-Detection) |
-| [Finance Complaint Detection](https://github.com/ShubhamGupta19/Finance-Complaint-Detection) |
-| [Realtime Environment Monitoring](https://github.com/ShubhamGupta19/Real-Time-Environmental-Monitoring) |
-| [Movie Recommender System](https://github.com/ShubhamGupta19/Movie-Recommender-System) |
-| [Realtime Shopping using Deep learning](https://github.com/ShubhamGupta19/Image-Search-Engine-using-Flask) | 
-| [Plant Species Detection](https://github.com/ShubhamGupta19/Plant_species_detection) |
-</div>
-
-#### Full Stack Development
-
-<div>
-
-| Project |
-|---------|
-| [Flutter Chat App](https://github.com/ShubhamGupta19/Flutter-Simple-Chat-App) |
-| [Blood Donation App](https://github.com/ShubhamGupta19/blood_donation_App_using_Flutter)|
-| [Authentication using flask](https://github.com/ShubhamGupta19/Authentication-using-Flask-and-MongoDB) |
-| [Retail Analysis Flask App](https://github.com/ShubhamGupta19/Retail-Analysis-Flask-App) |
-
-</div>
-
-
+🔒 **Private projects** &nbsp;·&nbsp; Visual Shopping Search &nbsp;·&nbsp; Plant Species Detection
 
 ### ⚙️ &nbsp;GitHub Analytics
 
