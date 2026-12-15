@@ -166,9 +166,9 @@
   <tr>
     <td width="40%" valign="middle">
       <a href="https://github.com/ShubhamGupta19/Movie-Recommender-System"><strong>Movie Recommender</strong></a><br>
-      <img alt="ML · Recommendations" src="https://img.shields.io/badge/ML-Recommendations-6343A4?style=flat&amp;labelColor=293647">
+      <img alt="Python · pandas" src="https://img.shields.io/badge/Python-pandas-6343A4?style=flat&amp;labelColor=293647">
     </td>
-    <td width="60%">Suggest movies based on a viewer’s interests.</td>
+    <td width="60%">Find films with similar ratings and check how many viewers rated both movies.</td>
   </tr>
   <tr>
     <th colspan="2" align="left">📱 &nbsp;Full Stack & Mobile</th>
@@ -178,28 +178,28 @@
       <a href="https://github.com/ShubhamGupta19/Flutter-Simple-Chat-App"><strong>Flutter Chat</strong></a><br>
       <img alt="Flutter · Firebase" src="https://img.shields.io/badge/Flutter-Firebase-185C9E?style=flat&amp;labelColor=293647">
     </td>
-    <td width="60%">Sign in with Firebase to chat in a mobile app.</td>
+    <td width="60%">Exchange live messages in a shared chat room using Firebase Auth and Firestore.</td>
   </tr>
   <tr>
     <td width="40%" valign="middle">
       <a href="https://github.com/ShubhamGupta19/blood_donation_App_using_Flutter"><strong>Blood Donation</strong></a><br>
       <img alt="Flutter · Dart" src="https://img.shields.io/badge/Flutter-Dart-185C9E?style=flat&amp;labelColor=293647">
     </td>
-    <td width="60%">Bring blood donation services to a mobile app.</td>
+    <td width="60%">Try the donor and organizer flows in a Flutter appointment prototype.</td>
   </tr>
   <tr>
     <td width="40%" valign="middle">
       <a href="https://github.com/ShubhamGupta19/Authentication-using-Flask-and-MongoDB"><strong>User Authentication</strong></a><br>
       <img alt="Flask · MongoDB" src="https://img.shields.io/badge/Flask-MongoDB-185C9E?style=flat&amp;labelColor=293647">
     </td>
-    <td width="60%">Handle user sign-in with a Flask backend and MongoDB.</td>
+    <td width="60%">Register, sign in, and count words in an uploaded text file.</td>
   </tr>
   <tr>
     <td width="40%" valign="middle">
       <a href="https://github.com/ShubhamGupta19/Retail-Analysis-Flask-App"><strong>Retail Analytics</strong></a><br>
       <img alt="Python · Flask" src="https://img.shields.io/badge/Python-Flask-185C9E?style=flat&amp;labelColor=293647">
     </td>
-    <td width="60%">Explore customer and retail data in a web app.</td>
+    <td width="60%">Look up a household to explore its shopping history and customer data.</td>
   </tr>
 </table>
 
